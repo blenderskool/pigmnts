@@ -12,8 +12,7 @@ repository = "https://github.com/blenderskool/pigmnts/tree/master/lib"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-serde = "^1.0.59"
-serde_derive = "^1.0.59"
+serde = { version = "1.0", features = ["derive"] }
 crossbeam-utils = "0.8"
 
 [dependencies.rand]
@@ -21,7 +20,7 @@ version = "0.7.2"
 features = ["wasm-bindgen"]
 
 [dependencies.wasm-bindgen]
-version = "0.2.50"
+version = "0.2.88"
 features = [
   "serde-serialize"
 ]
