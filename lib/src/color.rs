@@ -1,5 +1,5 @@
 use std::{convert::From, fmt};
-use serde_derive::Serialize;
+use serde::Serialize;
 
 #[derive(Serialize, Clone)]
 pub struct RGB {

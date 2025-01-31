@@ -1,7 +1,7 @@
 use crate::color;
 
-use wasm_bindgen::{prelude::*};
-use color::{LAB};
+use wasm_bindgen::prelude::*;
+use color::LAB;
 
 pub type WeightFn = fn(&LAB) -> f32;
 
